@@ -1,0 +1,24 @@
+%male logic
+male(robert).
+male(john).
+male(david).
+male(peter).
+male(bob).
+male(charlie).
+male(edward).
+
+% female logic
+female(linda).
+female(marry).
+female(susan).
+female(susan).
+female(elice).
+female(diana).
+
+% married logic
+married(robert,linda).
+married(john,marry).
+married(david,helen).
+married(peter,susan).
+
+
