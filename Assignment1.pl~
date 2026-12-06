@@ -1,0 +1,31 @@
+male(Kritan).
+male(Kunal).
+male(Krishna).
+male(Arjun).
+male(Bheem).
+female(Kriti).
+female(Kanta).
+female(Sita).
+
+parent(Krishna,Kritan).
+parent(Krishna,Kunal).
+parent(Kriti,Kritan).
+parent(Kriti,Kunal).
+
+brother(Kritan,Kunal).
+brother(Arjun,Krishna).
+brother(Bheem,Krishna).
+
+
+siblings(X,Y):-
+    parent(P,X),parent(P,Y),
+
+
+married(Krishna,Kriti).
+married(Bheem,Kanta).
+married(Arjun,Sita).
+
+husband(X,Y):-
+    married(X,Y).
+wife(X,Y):-
+    married(X,Y).
