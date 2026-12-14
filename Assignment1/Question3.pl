@@ -7,6 +7,7 @@ friend(reeti,deeya).
 friend(deeya,khushi).
 friend(khushi,ganesh).
 friend(ganesh,kritan).
+friend(ram,shyam).
 
 %mutual friendship
 friendship(X,Y):-

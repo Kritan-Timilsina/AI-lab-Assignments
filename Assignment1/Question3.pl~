@@ -17,7 +17,7 @@ friendship(X,Y):-
 
 %mutual-friend
 connected(X,Y):-
-    friend(X,Y).
+    friendship(X,Y).
 connected(X,Y):-
-    friend(X,Z),
+    friendship(X,Z),
     connected(Z,Y).
